@@ -10,7 +10,7 @@ An AI-powered quantitative research workstation for futures and options traders.
 - Factor Research — 量化因子研究
 - Strategy Management — 策略管理
 - Historical Backtesting — 历史数据回测
-- AI Agent Integration via MCP — AI智能体接入
+- AI Agent Integration via MCP — AI智能体接入策略择优
 产品展示 · Screenshots
 一套面向独立交易者与量化研究人员开发的量化研究系统。
 Early Access
